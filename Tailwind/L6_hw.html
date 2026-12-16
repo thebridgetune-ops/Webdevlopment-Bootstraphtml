@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseFlow — Startup Hero</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes fadeUp {
+      0% {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @keyframes sheen {
+      0% {
+        transform: translateX(-140%) skewX(-20deg);
+      }
+      100% {
+        transform: translateX(240%) skewX(-20deg);
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-white antialiased selection:bg-indigo-500/30 selection:text-indigo-200 overflow-x-hidden">
+  <section class="relative min-h-screen flex flex-col justify-between px-6 py-8 max-w-6xl mx-auto">
+    <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[520px] h-[280px] rounded-full bg-indigo-600/20 blur-3xl animate-pulse"></div>
+
+    <header class="relative z-10 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 font-semibold tracking-tight text-lg">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-500/20 border border-indigo-400/30 text-indigo-300">
+          <svg class="h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12a9 9 0 1 1-6.219-8.56" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span>PulseFlow</span>
+      </a>
+      <a href="#features" class="text-sm text-slate-300 hover:text-white transition">Explore</a>
+    </header>
+
+    <div class="relative z-10 my-auto py-16 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-medium text-emerald-300 animate-[fadeUp_0.6s_ease-out_both]">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+          </span>
+          <span>Live Edge Sync v2.4</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08] animate-[fadeUp_0.7s_ease-out_0.12s_both]">
+          Ship real-time workflows
+          <span class="bg-gradient-to-r from-indigo-400 via-sky-300 to-emerald-300 bg-clip-text text-transparent">
+            without the lag.
+          </span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-300 max-w-xl leading-relaxed animate-[fadeUp_0.7s_ease-out_0.24s_both]">
+          Connect webhooks, queues, and event streams in minutes. Built for small teams that want instant observability without heavy infrastructure.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2 animate-[fadeUp_0.7s_ease-out_0.36s_both]">
+          <a href="#start" class="group relative overflow-hidden inline-flex items-center gap-2 rounded-xl bg-indigo-500 hover:bg-indigo-400 px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/25 transition">
+            <span class="relative z-10">Start building free</span>
+            <span aria-hidden="true" class="relative z-10 transition-transform group-hover:translate-x-0.5">-&gt;</span>
+            <span class="pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-white/25 animate-[sheen_2.8s_ease-in-out_infinite]"></span>
+          </a>
+
+          <a href="#demo" class="inline-flex items-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/70 hover:bg-slate-800/80 px-5 py-3.5 text-sm font-medium text-slate-200 transition">
+            <span>View live demo</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 animate-[fadeUp_0.8s_ease-out_0.2s_both]">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/80 backdrop-blur p-6 shadow-2xl animate-[floatSlow_5.5s_ease-in-out_infinite]">
+          <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-5">
+            <div class="flex items-center gap-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="text-xs font-mono uppercase tracking-wider text-slate-400">Event Pipeline</span>
+            </div>
+            <span class="text-xs font-mono text-indigo-300 bg-indigo-500/10 border border-indigo-400/20 px-2.5 py-0.5 rounded-md">
+              14ms p99
+            </span>
+          </div>
+
+          <div class="space-y-3 text-sm font-mono">
+            <div class="flex items-center justify-between rounded-lg bg-slate-950/80 border border-slate-800/90 px-3.5 py-2.5">
+              <span class="text-slate-300">webhook.checkout.paid</span>
+              <span class="text-emerald-400 text-xs">200 OK</span>
+            </div>
+            <div class="flex items-center justify-between rounded-lg bg-slate-950/80 border border-slate-800/90 px-3.5 py-2.5">
+              <span class="text-slate-300">worker.invoice.queued</span>
+              <span class="text-sky-300 text-xs animate-pulse">processing</span>
+            </div>
+            <div class="flex items-center justify-between rounded-lg bg-slate-950/80 border border-slate-800/90 px-3.5 py-2.5">
+              <span class="text-slate-300">slack.alert.dispatched</span>
+              <span class="text-emerald-400 text-xs">delivered</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative z-10 flex justify-center pt-4">
+      <a href="#next" aria-label="Scroll down" class="inline-flex flex-col items-center gap-1 text-xs text-slate-400 hover:text-slate-200 transition">
+        <span>Scroll</span>
+        <svg class="h-4 w-4 animate-bounce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </div>
+  </section>
+</body>
+</html>
