@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="text-blue-700 bg-red-600 antialiased selection:bg-indigo-100">
+    
+    <!-- navigation -->
+
+    <header class="fixed w-full top-0 z-50 bg-white/90 backdrop-blur border border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a class="text-2xl text-cyan-400 font-bold " href="#">Galaxy <span class="text-indigo-600 ">.</span></a>
+            <nav class="hidden md:flex gap-8 font-medium text-sm text-gray-600">
+               <a href="#services " class="hover:text-indigo-600">Services</a>
+               <a href="#work " class="hover:text-indigo-600">Work</a>
+               <a href="#contact" class="hover:text-indigo-600"> Contact</a>
+
+            </nav>
+            <button class="md:hidden text-gray-600">
+                <!-- Use svg icons from flowbite. https://flowbite.com/icons/-->
+
+                <svg class="w-6 h-6" fill="none" stroke="currentColour " viewbox="0 0 24 24"><path stroke-linecap="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+
+            </button>
+        </div>
+    </header>
+
+<!-- Hero Section -->
+ <section class="pt-36 pb-20 px-6 bg-gradient-to-b from-indigo-50/50 to-transparent text-center">
+    <div class="max-w-3xl mx-auto">
+        <h1 class="text-5xl md:text-6xl font-extrabold mb-6 text-gray-900 tracking-tight">Digital experences <span class="text-indigo-600">that scale</span></h1>
+        <p class="text-lg text-gray-600 mb-10">Clean code, Seamless user intercations, and mesurable results. </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#contact" class="px-6 py-3 rounded-lg font-meduim transition active:scale-95 bg-white text-gray-700 border border-gray-600">
+          Start a project
+            </a>
+            <a href="#work" class="px-6 py-3 rounded-lg font-meduim transition active:scale-95 bg-white text-indigo-600 text-white hover:bg-indigo-100">
+                view portfolio
+            </a>
+        </div>
+    </div>
+ </section>
+
+</body>
+</html>
